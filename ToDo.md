@@ -1,0 +1,24 @@
+This is a atempt to give an overview on things that can be improved or added to the Prayer Times Plasmoid.
+
+## Plasmoid ##
+
+* Add other form factors
+* Make it play the athan (find a nice athan file with appropriate license)
+* Find/make some nice icons
+    * Minbar besides the prayer times
+    * Kaaba on the qibla tab
+
+
+
+## Data Engine ##
+
+* Check for argument validity
+* Support custom calculation methods
+
+
+
+## Configuration ##
+
+* Get location from geo location engine
+* Make it possible to customize the calculation method
+* Make it possible to define correction offsets for prayer times
